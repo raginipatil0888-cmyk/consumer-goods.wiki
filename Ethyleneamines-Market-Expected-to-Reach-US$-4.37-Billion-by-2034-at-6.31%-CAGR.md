@@ -87,6 +87,7 @@ Key companies operating in the market include:
 * Balaji Speciality Chemicals Limited
 * Oriental Union Chemical Corporation
 * Kanto Chemical Co., Inc.
+
 These companies focus on strengthening their manufacturing capabilities, improving product quality, and expanding their geographical presence to address increasing demand from various end-use industries.
 
 Future Outlook
