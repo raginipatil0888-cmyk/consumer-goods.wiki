@@ -1,4 +1,4 @@
-The global modacrylic fiber market is experiencing steady growth, driven by increasing demand for flame-resistant materials across industrial, protective clothing, home furnishing, and hair fiber applications. Modacrylic fibers, which are synthetic copolymers primarily composed of acrylonitrile and other vinyl components, are valued for their exceptional flame resistance, softness, durability, and ease of blending with other fibers. These properties have made modacrylic fibers an essential material in numerous industries where safety, performance, and comfort are critical.
+The global modacrylic fiber market is experiencing steady growth, driven by increasing demand for flame-resistant materials across industrial, protective clothing, home furnishing, and hair fiber applications. 
 
 According to market estimates, The [modacrylic fiber market](https://www.theinsightpartners.com/reports/modacrylic-fiber-market) was valued at US$ 586.19 million in 2025 and is projected to reach US$ 734.09 million by 2034, registering a CAGR of 2.53% during 2026–2034.
 
@@ -76,6 +76,7 @@ The modacrylic fiber market features a mix of global and regional manufacturers 
 * Dralon GmbH
 * Pasupati Acrylon Limited
 * TAEKWANG Industrial Co., Ltd.
-* Future Outlook
+
+Future Outlook
 
 The future of the modacrylic fiber market appears positive, supported by rising safety awareness, expanding industrial activity, and increasing demand for flame-resistant textile solutions. Ongoing growth in protective apparel, home furnishing, and personal care applications will continue to create new opportunities for manufacturers.
